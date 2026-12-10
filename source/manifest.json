@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Streaming Community Domain Updater",
+  "version": "1.5",
+  "description": "Checks for the latest StreamingCommunity domain on browser startup or manually from the popup, with a customizable source URL.",
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Streaming Community Domain Updater",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      width: 280px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 14px;
+      background: #141414;
+      color: #fff;
+      margin: 0;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding-bottom: 12px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #2a2a2a;
+    }
+    .header img {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1.5px solid rgba(229, 9, 20, 0.6);
+      box-shadow: 0 0 12px rgba(229, 9, 20, 0.25);
+    }
+    h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: #e50914;
+      line-height: 1.25;
+    }
+    p {
+      font-size: 12px;
+      color: #ccc;
+      margin: 5px 0;
+      word-break: break-all;
+    }
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid #2a2a2a;
+      font-size: 12px;
+      color: #ddd;
+    }
+    .switch {
+      position: relative;
+      display: inline-block;
+      width: 36px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+    .switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .slider {
+      position: absolute;
+      cursor: pointer;
+      inset: 0;
+      background-color: #3a3a3a;
+      transition: 0.2s;
+      border-radius: 20px;
+    }
+    .slider:before {
+      position: absolute;
+      content: "";
+      height: 14px;
+      width: 14px;
+      left: 3px;
+      bottom: 3px;
+      background-color: #fff;
+      transition: 0.2s;
+      border-radius: 50%;
+    }
+    input:checked + .slider {
+      background-color: #e50914;
+    }
+    input:checked + .slider:before {
+      transform: translateX(16px);
+    }
+    .custom-box {
+      display: none;
+      margin-top: 8px;
+    }
+    .custom-box.visible {
+      display: block;
+    }
+    .custom-box input {
+      width: 100%;
+      padding: 7px 8px;
+      font-size: 12px;
+      background: #1f1f1f;
+      color: #fff;
+      border: 1px solid #3a3a3a;
+      border-radius: 4px;
+      outline: none;
+    }
+    .custom-box input:focus {
+      border-color: #e50914;
+    }
+    .hint {
+      font-size: 10px;
+      color: #888;
+      margin-top: 4px;
+    }
+    button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 8px;
+      background: #e50914;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 12px;
+    }
+    button:hover {
+      background: #b20710;
+    }
+    #status {
+      margin-top: 8px;
+      font-size: 11px;
+      color: #46d369;
+      min-height: 14px;
+    }
+    #status.error {
+      color: #ff5c5c;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="icons/logo.png" alt="Streaming Community Domain Updater Logo">
+    <h3>Streaming<br>Community<br>Domain Updater</h3>
+  </div>
+  <p>Current domain:<br><strong id="domain">Loading...</strong></p>
+  <p>Last checked: <span id="time">-</span></p>
+
+  <div class="toggle-row">
+    <span>Custom source URL</span>
+    <label class="switch">
+      <input type="checkbox" id="customToggle">
+      <span class="slider"></span>
+    </label>
+  </div>
+
+  <div class="custom-box" id="customBox">
+    <input type="url" id="customUrlInput" placeholder="https://www.streaming-community.fly/">
+    <div class="hint" id="saveHint">Saved automatically</div>
+  </div>
+
+  <button id="checkBtn">Check & Update Now</button>
+  <div id="status"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
