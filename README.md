@@ -3,24 +3,35 @@ A lightweight browser extension for Brave and Google Chrome (Manifest V3) that a
 
 
 ## Key Features
+<table>
+  <tr>
+    <td width="290" valign="top">
+      <img width="346" height="419" alt="image" src="https://github.com/user-attachments/assets/7e9c8928-5a67-41ba-9c7d-c3699738edda" />
+    </td>
+    <td valign="top">
+      <ul>
+        <li><b>Automatic Startup Check:</b> Checks for the active domain once when the browser launches, with zero heavy background processes or periodic timers.</li>
+        <li><b>Instant Tab Redirection:</b> If you have open tabs pointing to an outdated domain (e.g., <code>https://olddomain.it/titles/1234</code>), the extension automatically redirects them to the new domain (<code>https://newdomain.org/titles/1234</code>).</li>
+        <li><b>Manual Check from Popup:</b> Click <b>Check &amp; Update Now</b> inside the popup to verify and sync your open tabs at any time.</li>
+        <li><b>Customizable Source URL:</b> Built-in toggle inside the popup to replace the default source link (<code>https://www.streaming-community.fly/</code>) in case it ever changes in the future.</li>
+        <li><b>Privacy First:</b> No data is ever collected or sent to external servers; all settings remain stored locally in your browser (<code>chrome.storage.local</code>).</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
-* **Automatic Startup Check:** Checks for the active domain once when the browser launches, with zero heavy background processes or periodic timers.
-* **Instant Tab Redirection:** If you have open tabs pointing to an outdated domain (e.g., `https://olddomain.it/titles/1234`), the extension automatically redirects them to the new domain (`https://newdomain.org/titles/1234`).
-* **Manual Check from Popup:** Click **Check & Update Now** inside the popup to verify and sync your open tabs at any time.
-* **Customizable Source URL:** Built-in toggle inside the popup to replace the default source link (`https://www.streaming-community.fly/`) in case it ever changes in the future.
-* **Privacy First:** No data is ever collected or sent to external servers; all settings remain stored locally in your browser (`chrome.storage.local`).
 
 ## 📥 Installation (Brave / Chrome)
 
-1. Download the latest **`sc-auto-updater-en.zip`** package from the [**Releases**](../../releases) section of this repository.
-2. **Extract the ZIP** into a permanent folder on your computer (e.g., `Documents\sc-auto-updater`) so the browser can keep reading it.
+1. Download this repository by clicking the green **Code** button at the top of the page and selecting **Download ZIP** (or clone it via `git clone`).
+2. **Extract the ZIP** into a permanent folder on your computer (e.g., `Documents\streaming-community-domain-updater`) so the browser can keep reading it.
 3. Open your browser and navigate to the extensions management page:
-   * **Brave:** `brave://extensions`
-   * **Chrome:** `chrome://extensions`
+   - **Brave:** `brave://extensions`
+   - **Chrome:** `chrome://extensions`
 4. Enable **Developer mode** using the toggle in the top-right corner.
-5. Click **Load unpacked** in the top-left corner and select the `sc-auto-updater` folder *(the one directly containing `manifest.json`)*.
+5. Click **Load unpacked** in the top-left corner and select the **`source`** folder inside the extracted repository (*the one directly containing `manifest.json`*).
 6. *(Recommended)* Click the **puzzle piece icon** next to the address bar and pin **Streaming Community Domain Updater** for quick access.
-
+   
 ## 🔄 How to Update
 
 1. Download the newest `.zip` file from [**Releases**](../../releases) and extract it, overwriting the files inside your existing `sc-auto-updater` folder.
