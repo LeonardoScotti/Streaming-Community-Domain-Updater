@@ -1,5 +1,5 @@
 <h1>
-  <img src="source/icons/logo.png" alt="Logo" width="42" align="absmiddle" />&nbsp;Streaming-Community-Domain-Updater
+  <img src="source/icons/logo.png" alt="Logo" width="42" align="absmiddle" />&nbsp;Streaming-Community Domain Updater
 </h1>
 A lightweight browser extension for Brave and Google Chrome (Manifest V3) that automatically detects the latest StreamingCommunity domain on browser startup (or via manual check) and updates the URL of all open tabs, preserving the exact path of the movie or episode you were watching.
 
@@ -36,9 +36,9 @@ A lightweight browser extension for Brave and Google Chrome (Manifest V3) that a
    
 ## 🔄 How to Update
 
-1. Download the newest `.zip` file from [**Releases**](../../releases) and extract it, overwriting the files inside your existing `sc-auto-updater` folder.
-2. Go to `brave://extensions` (or `chrome://extensions`) and click the **Reload** icon (circular arrow) on the extension card.
-
+1. Download the latest version of the repository via **Code → Download ZIP** and overwrite the files inside your local **`source`** folder (or run `git pull` if you cloned the repository).
+2. Go to `brave://extensions` (or `chrome://extensions`) and click the **Reload** icon (circular arrow) on the **Streaming Community Domain Updater** card.
+   
 ## 📁 Project Structure
 
 ```text
